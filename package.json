@@ -2,6 +2,13 @@
 	"name": "y-s2",
 	"version": "0.0.0",
 	"private": true,
+	"devEngines": {
+		"packageManager": {
+			"name": "npm",
+			"version": ">=11.17.0",
+			"onFail": "error"
+		}
+	},
 	"scripts": {
 		"deploy": "wrangler deploy",
 		"dev": "wrangler dev",
